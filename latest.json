@@ -1,0 +1,14 @@
+{
+  "schema": 1,
+  "product": "Feileishen",
+  "version": "5.2.0",
+  "tag": "v5.2.0",
+  "published_at": "2026-12-15T00:00:00Z",
+  "notes": "飞雷神 v5.2.0 正式版更新：完整修复全系列手套（8 大系列、94 款经典与新款涂装）局内任意时刻跨系及同款即时热重载与原厂无损还原，全面重构低开销内存采样与屏幕刷新率自适应同步引擎，确保游戏帧率与操作响应零损耗。",
+  "asset": "Feileishen.exe",
+  "size": 8131072,
+  "sha256": "df55319505d82b821f6626c59b06b22015b711f82cb9eb005549dcbe932edf7a",
+  "download_url": "https://github.com/HUAXIANs/feileishen-updates/releases/download/v5.2.0/Feileishen.exe",
+  "mirror_url": "https://feileishen.anqila.xyz/updates/download",
+  "page_url": "https://github.com/HUAXIANs/feileishen-updates/releases/tag/v5.2.0"
+}
